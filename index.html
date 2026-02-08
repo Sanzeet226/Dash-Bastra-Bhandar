@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dash Bastra Bhandar - Inventory & Sponsors</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-container">
+        <h2 class="logo"><i class="fas fa-tshirt"></i> Dash Bastra Bhandar</h2>
+        <ul class="nav-menu">
+          <li>
+            <a href="#" class="nav-link active" data-page="inventory"
+              ><i class="fas fa-home"></i> Home</a
+            >
+          </li>
+          <li>
+            <a href="#" class="nav-link" data-page="sponsors"
+              ><i class="fas fa-handshake"></i> Sponsors</a
+            >
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="page-container">
+      <div id="inventory-page" class="page active">
+        <div class="container">
+          <header class="hero">
+            <h1><i class="fas fa-store"></i> DASH BASTRA BHANDAR</h1>
+            <h2>Specialist in All Clothing Items</h2>
+            <p class="tagline">
+              Your one-stop shop for quality fashion and apparel
+            </p>
+          </header>
+
+          <div id="roleSelector">
+            <label for="userRole"
+              ><i class="fas fa-user-shield"></i> Select Role:</label
+            >
+            <select id="userRole">
+              <option value="user">User (View Only)</option>
+              <option value="admin">Admin (Full Access)</option>
+            </select>
+            <div id="loginForm" style="display: none; margin-top: 10px">
+              <input type="text" id="username" placeholder="Username" />
+              <input type="password" id="password" placeholder="Password" />
+              <button id="loginBtn">
+                <i class="fas fa-sign-in-alt"></i> Login
+              </button>
+              <span id="loginError" style="color: red; display: none"
+                >Invalid credentials!</span
+              >
+            </div>
+          </div>
+
+          <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search items..." />
+            <button id="exportBtn">
+              <i class="fas fa-download"></i> Export Data
+            </button>
+          </div>
+
+          <form id="itemForm" style="display: none">
+            <input type="text" id="itemName" placeholder="Item Name" required />
+            <input
+              type="number"
+              id="itemQuantity"
+              placeholder="Quantity"
+              required
+            />
+            <input
+              type="number"
+              id="itemPrice"
+              step="0.01"
+              placeholder="Price"
+              required
+            />
+            <input type="file" id="itemImage" accept="image/*" required />
+            <button type="submit"><i class="fas fa-plus"></i> Add Item</button>
+            <button
+              type="button"
+              id="cancelEdit"
+              style="background-color: #f44336; display: none"
+            >
+              <i class="fas fa-times"></i> Cancel Edit
+            </button>
+          </form>
+          <div id="inventoryList"></div>
+        </div>
+      </div>
+
+      <div id="sponsors-page" class="page">
+        <div class="container">
+          <h1><i class="fas fa-handshake"></i> Our Sponsors</h1>
+          <p class="sponsor-intro">
+            We are proud to be supported by these amazing partners who help us
+            bring you the best in fashion.
+          </p>
+          <div id="sponsor-carousel" class="sponsor-carousel">
+            <!-- Sponsors will be dynamically loaded here -->
+          </div>
+          <div class="sponsor-stats">
+            <div class="stat">
+              <i class="fas fa-users"></i>
+              <h3>1000+</h3>
+              <p>Happy Customers</p>
+            </div>
+            <div class="stat">
+              <i class="fas fa-tshirt"></i>
+              <h3>500+</h3>
+              <p>Clothing Items</p>
+            </div>
+            <div class="stat">
+              <i class="fas fa-globe"></i>
+              <h3>5+</h3>
+              <p>Years of Service</p>
+            </div>
+          </div>
+          <div class="become-sponsor">
+            <h2>Become a Sponsor</h2>
+            <p>
+              Interested in partnering with us? Contact us to explore
+              sponsorship opportunities.
+            </p>
+            <button class="cta-btn">
+              <i class="fas fa-envelope"></i> Get in Touch
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
